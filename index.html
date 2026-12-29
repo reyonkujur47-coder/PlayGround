@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#07141a" />
+  <link rel="icon" href="data:," />
+  <title>Neon Coast — Open City</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="game-shell">
+    <canvas id="world" aria-label="Neon Coast open world game"></canvas>
+    <div class="vignette"></div>
+    <header class="topbar">
+      <div class="brand"><div class="brand-mark">N<span>✦</span></div><div><strong>NEON COAST</strong><small>OPEN CITY · 01</small></div></div>
+      <div class="top-right"><div class="weather"><span class="sun">☼</span><div><b>28°</b><small>GOLDEN HOUR</small></div></div><div class="avatar">A</div></div>
+    </header>
+    <section class="mission-card" id="mission-card">
+      <div class="mission-eyebrow"><span class="live-dot"></span> SIDE JOB <span id="mission-number">01 / 03</span></div>
+      <h1 id="mission-title">The Long Way Home</h1>
+      <p id="mission-description">Ride to the waterfront and meet Nia.</p>
+      <div class="mission-progress"><div><span id="mission-distance">350 m</span><span>REWARD&nbsp; <b id="mission-reward">$250</b></span></div><div class="progress-track"><i id="progress-fill"></i></div></div>
+      <div class="route-icon">↗</div>
+    </section>
+    <div class="map-card" id="map-card"><canvas id="minimap" width="168" height="142"></canvas><div class="map-tag">PORT AZURE <span>◉ LIVE</span></div></div>
+    <div class="status-pill"><span class="status-icon">⌁</span><span id="mode-label">ON FOOT</span><i></i><span id="speed-label">0 KM/H</span></div>
+    <div class="wallet"><span>AVAILABLE BALANCE</span><strong id="cash">$ 2,450</strong></div>
+    <div class="controls-hint" id="desktop-hint"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd><span>MOVE</span><kbd>SHIFT</kbd><span>SPRINT</span></div>
+    <div class="toast" id="toast">Checkpoint reached!</div>
+    <div class="mission-complete" id="mission-complete"><div class="complete-icon">✓</div><div><b>JOB COMPLETE</b><span>Good things travel fast.</span></div><strong>+$250</strong></div>
+    <div class="mobile-controls" id="mobile-controls">
+      <div class="stick" id="stick"><div class="stick-ring"></div><div class="stick-knob" id="stick-knob"></div></div>
+      <button class="action-btn" id="action-button"><span>↗</span><small>INTERACT</small></button>
+      <button class="run-btn" id="run-button">⇧</button>
+    </div>
+    <div class="bottom-bar"><span>✦&nbsp; YOUR CITY. YOUR STORY.</span><button id="sound-button" aria-label="Toggle sound">♫ <span>SOUND ON</span></button><button id="map-button">⌖ <span>MAP</span></button></div>
+    <div class="map-overlay" id="map-overlay"><button id="close-map">×</button><div class="map-title">PORT AZURE <small>YOUR WORLD, WIDE OPEN</small></div><canvas id="bigmap" width="900" height="620"></canvas><div class="map-legend"><span><i class="legend-player"></i> YOU</span><span><i class="legend-mission"></i> NEXT DESTINATION</span><span>WASD / JOYSTICK TO EXPLORE</span></div></div>
+    <div class="start-overlay" id="start-overlay"><div class="start-content"><div class="start-logo">N<span>✦</span></div><div class="start-kicker">A CITY WITHOUT A SCRIPT</div><h2>Make your own<br><em>kind of living.</em></h2><p>Sunlit streets. Your ride. A thousand little stories waiting around the corner.</p><button id="start-button">ENTER PORT AZURE <span>→</span></button><small>BEST EXPERIENCED WITH SOUND</small></div><div class="start-footer">A NEON COAST STORY <span>EST. 2025 · PACIFIC DISTRICT</span></div></div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
